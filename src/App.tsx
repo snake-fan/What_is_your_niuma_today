@@ -1,5 +1,3 @@
-import { categories } from './data/categories';
-import { cowProfiles } from './data/cowProfiles';
 import { questions } from './data/questions';
 import { useQuizSession } from './hooks/useQuizSession';
 import { HomePage } from './pages/HomePage';
@@ -14,14 +12,7 @@ const App = () => {
       <div className="app-shell__backdrop app-shell__backdrop--one" />
       <div className="app-shell__backdrop app-shell__backdrop--two" />
 
-      {session.view === 'home' ? (
-        <HomePage
-          questionCount={questions.length}
-          cowCount={cowProfiles.length}
-          categoryCount={categories.length}
-          onStart={session.startQuiz}
-        />
-      ) : null}
+      {session.view === 'home' ? <HomePage onStart={session.startQuiz} /> : null}
 
       {session.view === 'quiz' ? (
         <QuizPage

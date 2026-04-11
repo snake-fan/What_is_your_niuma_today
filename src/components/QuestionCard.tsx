@@ -18,7 +18,6 @@ export const QuestionCard = ({
     <section className="question-card">
       <div className="question-card__meta">
         <span className="question-card__index">{questionLabel}</span>
-        <span className="question-card__hint">单选，可回退修改</span>
       </div>
       <h2 className="question-card__title">{question.text}</h2>
       <div className="question-card__options">

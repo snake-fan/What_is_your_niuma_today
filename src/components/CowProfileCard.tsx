@@ -120,11 +120,6 @@ export const CowProfileCard = ({ cow }: CowProfileCardProps) => {
           <h3>避免事项</h3>
           <BulletList items={listWithFallback(profile?.avoidList ?? [], '不要继续给自己加戏')} />
         </article>
-
-        <article className="detail-panel detail-panel--wide detail-panel--accent">
-          <h3>分享文案</h3>
-          <p>{withFallback(profile?.shareText, `测出来我是 ${cow.name}，今天开不了工不是懒，是启动系统真的歪了。`)}</p>
-        </article>
       </div>
     </section>
   );

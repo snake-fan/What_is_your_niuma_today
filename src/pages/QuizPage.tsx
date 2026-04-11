@@ -1,6 +1,5 @@
 import { useState } from 'react';
 
-import { ProgressBar } from '../components/ProgressBar';
 import { QuestionCard } from '../components/QuestionCard';
 import type { AnswerMap, Question } from '../types/quiz';
 import { formatQuestionProgress } from '../utils/formatters';
@@ -75,14 +74,8 @@ export const QuizPage = ({
       <section className="quiz-topbar">
         <div>
           <p className="quiz-topbar__eyebrow">测试进行中</p>
-          <h1 className="quiz-topbar__title">今天的工，到底卡在哪个机制上？</h1>
+          <h1 className="quiz-topbar__title">你今天是什么牛马 ？</h1>
         </div>
-        <ProgressBar
-          value={answeredCount}
-          total={questions.length}
-          label={`已完成 ${answeredCount} / ${questions.length}`}
-          helperText="支持回退修改答案，未答完提交会自动提示"
-        />
       </section>
 
       <div className="quiz-layout">
