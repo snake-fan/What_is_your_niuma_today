@@ -1,0 +1,85 @@
+{
+  "version": "v1_32_cow_categories",
+  "schema": {
+    "id": "string",
+    "name": "string",
+    "description": "string",
+    "core_mechanism": "string",
+    "profile_ids": ["string"],
+    "tags": ["string"]
+  },
+  "categories": [
+    {
+      "id": "pressure_trigger",
+      "name": "压力点火型",
+      "description": "这类牛马平时不太动，一旦被逼、被催、临近截止、开始愧疚，执行力就突然升起来。不是没能力，是需要外部或内在压力当打火机。",
+      "core_mechanism": "通过截止时间、愧疚感、濒死感或放弃体面来启动。",
+      "profile_ids": ["cow_01", "cow_07", "cow_14", "cow_16"],
+      "tags": ["deadline", "外部压力", "临期爆发", "补偿劳动", "生存驱动"]
+    },
+    {
+      "id": "environment_barrier",
+      "name": "环境结界型",
+      "description": "这类牛马不是不会干，而是场子不对就干不了。安静、秩序、仪式感、工位感、低打扰，是他们进入状态的必要结界。",
+      "core_mechanism": "通过环境隔离、氛围、秩序或制度框架来点火。",
+      "profile_ids": ["cow_02", "cow_04", "cow_12", "cow_13", "cow_17", "cow_22"],
+      "tags": ["安静", "工位", "仪式感", "秩序", "环境敏感", "结界"]
+    },
+    {
+      "id": "low_battery",
+      "name": "低电量求生型",
+      "description": "这类牛马最大的问题不是懒，而是能量不足、精神掉线或容易被任务压碎。更适合热启动、低门槛、微推进。",
+      "core_mechanism": "通过降低门槛、恢复能量、现实落点或复利积累来维持运转。",
+      "profile_ids": ["cow_05", "cow_08", "cow_15", "cow_19", "cow_31"],
+      "tags": ["没电", "热启动", "小步推进", "精神掉线", "慢炖"]
+    },
+    {
+      "id": "emotion_fueled",
+      "name": "情绪爆燃型",
+      "description": "这类牛马的执行力和情绪高度绑定。烦、躁、上头、仪式感、语言输出，都会直接影响他们能不能开始。",
+      "core_mechanism": "通过情绪峰值、泄洪、上头、仪式或表达来把能量导入任务。",
+      "profile_ids": ["cow_03", "cow_06", "cow_11", "cow_22"],
+      "tags": ["上头", "暴躁推进", "情绪驱动", "说出来", "玄学按钮"]
+    },
+    {
+      "id": "avoidance_detour",
+      "name": "绕路逃避型",
+      "description": "这类牛马看起来很忙，但总是不进核心。他们会准备、巡逻、做边角料、考古旧坑，或者赌一个更好的开始时机。",
+      "core_mechanism": "通过绕路、巡视、准备、杂活或旧账回溯来规避真正的核心任务。",
+      "profile_ids": ["cow_09", "cow_10", "cow_17", "cow_21", "cow_30", "cow_32"],
+      "tags": ["假开工", "外围巡视", "边角料", "旧账", "侥幸拖延", "不碰核心"]
+    },
+    {
+      "id": "output_blocked",
+      "name": "输出阻塞型",
+      "description": "这类牛马不是不懂，也不是不想做，而是卡在输出口：第一句吐不出来、局部循环出不去、后台预热迟迟不落地。",
+      "core_mechanism": "通过降低输出门槛、先吐垃圾、限时出环或接落地动作来疏通。",
+      "profile_ids": ["cow_06", "cow_19", "cow_25", "cow_28"],
+      "tags": ["第一句困难", "卡开头", "循环修改", "预热过长", "通路堵塞"]
+    },
+    {
+      "id": "external_anchor",
+      "name": "外部锚点型",
+      "description": "这类牛马不是纯靠自驱，他们需要陪伴、提醒、角色、在场感，或者某种外部机制把自己钉住，才不至于飘走。",
+      "core_mechanism": "通过他人在场、提醒追问、身份切换或外部结构来稳定执行。",
+      "profile_ids": ["cow_13", "cow_23", "cow_26", "cow_27"],
+      "tags": ["body doubling", "陪伴监督", "提醒", "角色切换", "在场感"]
+    },
+    {
+      "id": "task_intimidation",
+      "name": "任务威压型",
+      "description": "这类牛马还没开始，就先被任务本身的体积、正式程度、重要性或象征意义压住了。问题不是不会，是先被吓住。",
+      "core_mechanism": "通过任务降级、去神化、切小和先碰边缘，降低威压感。",
+      "profile_ids": ["cow_08", "cow_24", "cow_29"],
+      "tags": ["畏难", "先怂", "任务太大", "去神化", "威压感"]
+    },
+    {
+      "id": "heavy_mode",
+      "name": "重口驱动型",
+      "description": "这类牛马都带一点极端、自毁或戏剧化倾向。有人靠挑战快感活着，有人靠自焚推进，有人低姿态蠕动，有人把任务上升成家族史诗。",
+      "core_mechanism": "通过高强度刺激、戏剧化意义、极端投入或阴暗持续来推动任务。",
+      "profile_ids": ["cow_12", "cow_18", "cow_20", "cow_24"],
+      "tags": ["极端", "挑战快感", "自焚", "宿命感", "阴暗推进"]
+    }
+  ]
+}
